@@ -1,0 +1,4 @@
+#which files and folders we dont want to upload to git
+.env
+__pycache__
+venv/.env 
